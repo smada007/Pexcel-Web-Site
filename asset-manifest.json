@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.c8e12092.css",
-    "main.js": "/static/js/main.144fa064.js",
+    "main.css": "/static/css/main.e6325044.css",
+    "main.js": "/static/js/main.1e0231dd.js",
     "static/js/453.b62fd689.chunk.js": "/static/js/453.b62fd689.chunk.js",
     "static/media/PexcelLogo.png": "/static/media/PexcelLogo.dd4b6318feb978b50b83.png",
     "static/media/Silos.png": "/static/media/Silos.0271efcd66d5afbe6be4.png",
@@ -11,12 +11,12 @@
     "static/media/Security.png": "/static/media/Security.2af153bd22f7983ea606.png",
     "static/media/Portfolio.png": "/static/media/Portfolio.0d39b9fc7803cd8ed1f1.png",
     "index.html": "/index.html",
-    "main.c8e12092.css.map": "/static/css/main.c8e12092.css.map",
-    "main.144fa064.js.map": "/static/js/main.144fa064.js.map",
+    "main.e6325044.css.map": "/static/css/main.e6325044.css.map",
+    "main.1e0231dd.js.map": "/static/js/main.1e0231dd.js.map",
     "453.b62fd689.chunk.js.map": "/static/js/453.b62fd689.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.c8e12092.css",
-    "static/js/main.144fa064.js"
+    "static/css/main.e6325044.css",
+    "static/js/main.1e0231dd.js"
   ]
 }
