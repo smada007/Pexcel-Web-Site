@@ -226,6 +226,30 @@ export default function Home() {
                   </button>
                 </div>
               </div>
+
+              {/* UAT Template */}
+              <div className="bg-white rounded-2xl shadow-md p-6 md:col-span-2">
+                <h4 className="text-xl font-semibold text-text mb-2">
+                  UAT Template for Excel
+                </h4>
+                <p className="text-sm text-gray-700 leading-relaxed mb-3">
+                  Structured user acceptance testing for projects where Jira or
+                  Azure DevOps is more than you need.
+                </p>
+                <ul className="text-sm text-gray-700 space-y-1 mb-5">
+                  <li>• Built for business testers, in a tool they already know</li>
+                  <li>• Evidence, defects and sign-off in one place</li>
+                  <li>• Live progress summary for managers</li>
+                </ul>
+                <div className="flex justify-center">
+                  <button
+                    onClick={() => navigate("/uat-template")}
+                    className={primaryButtonClass}
+                  >
+                    Request the UAT template
+                  </button>
+                </div>
+              </div>
             </div>
 
             <p

@@ -3,6 +3,7 @@ import { Briefcase, Shield, ChartColumn, PenTool } from "lucide-react";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
 import ScrollToTop from "../components/ScrollToTop";
+import { Link } from "react-router-dom";
 // Inject keyframes & utility CSS
 const styleSheet = document.createElement("style");
 styleSheet.textContent = `
@@ -214,6 +215,36 @@ export default function Services() {
 
                 we ensure AIRisk implementations are grounded in real-world insights and aligned to stakeholder priorities.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Tools we share */}
+      <section className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl text-center font-bold text-text mb-4">
+            Tools We Share
+          </h2>
+          <p className="text-center text-gray-700 mb-10 max-w-2xl mx-auto">
+            Practical tools from our own delivery work, shared with
+            organisations that can use them.
+          </p>
+          <div className="max-w-3xl mx-auto bg-secondary p-8 rounded-2xl shadow-xl">
+            <h3 className="text-2xl font-semibold text-text mb-3">
+              UAT Template for Excel
+            </h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+              Structured user acceptance testing for projects where Jira or
+              Azure DevOps is more than you need. Business testers work in
+              Excel, and project and test managers get evidence, defect
+              tracking, sign-off and a live progress summary.
+            </p>
+            <Link
+              to="/uat-template"
+              className="inline-block bg-primary text-white font-bold py-3 px-8 rounded-lg hover:bg-purple-900 transition duration-300"
+            >
+              Find out more and request it
+            </Link>
           </div>
         </div>
       </section>

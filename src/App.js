@@ -5,6 +5,7 @@ import Services from './pages/Services';
 import Contact from './pages/Contact';
 import OpsRisk from './pages/OpsRisk';
 import AIRisk from './pages/AIRisk';
+import UATTemplate from './pages/UATTemplate';
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
 	<Route path="/opsrisk" element={<OpsRisk />} />
         <Route path="/airisk" element={<AIRisk />} />
+        <Route path="/uat-template" element={<UATTemplate />} />
       </Routes>
     </Router>
   );
